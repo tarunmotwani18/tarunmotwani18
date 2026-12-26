@@ -6,7 +6,7 @@
 ![BI & Visualization](https://img.shields.io/badge/BI_%26_VISUALIZATION-TABLEAU_%26_LOOKER-1E8E7A?style=for-the-badge&labelColor=0F5C4E)
 ![Data & Scripting](https://img.shields.io/badge/DATA_%26_SCRIPTING-SQL_%26_PYTHON-388E3C?style=for-the-badge&labelColor=1B5E20)
 
-Hi there — feel free to explore, star ⭐, or fork my repositories. I turn raw business data and repetitive manual tasks into clear BI dashboards, actionable insights, and AI-powered automated workflows.
+Hi there - feel free to explore, star ⭐, or fork my repositories. I turn raw business data and repetitive manual tasks into clear BI dashboards, actionable insights, and AI-powered automated workflows.
 
 ### Core Toolkit
 
