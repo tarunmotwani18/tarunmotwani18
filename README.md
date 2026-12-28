@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2600&pause=900&color=2EB0F7&vCenter=true&width=750&lines=Hello%2C+my+name+is+Tarun+Motwani;Data+%26+Business+Analyst+based+in+Berlin;AI+%26+Automation+%7C+BI+%26+Decision+Insights;SQL+%7C+Python+%7C+Tableau+%7C+Looker+Studio+%7C+Make)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2600&pause=900&color=2EB0F7&vCenter=true&width=750&lines=Data+%26+Business+Analyst+in+Berlin;SQL+%7C+Python+%7C+Tableau+%7C+Looker+Studio;Automation+with+Make+%26+Claude+Code)](https://git.io/typing-svg)
 
 I'm an IBA master's student at Europa-Universität Viadrina in Frankfurt (Oder), based in Berlin and graduating soon. I'm interested in data and business analytics roles, and in automating repetitive work where it genuinely saves time.
 
