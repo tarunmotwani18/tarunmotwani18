@@ -15,6 +15,6 @@ At the moment, I'm improving my SQL and building small projects that I can expla
 
 ### Tools I use
 
-SQL · Python · Tableau · Looker Studio · Google Sheets · Make · Claude Code
+SQL · Python · Tableau · Looker Studio · Advanced Excel · Google Sheets · HubSpot · Make · Claude Code
 
 You can find me on [LinkedIn](https://www.linkedin.com/in/tarun-motwani).
