@@ -6,8 +6,8 @@ At the moment, I'm improving my SQL and building small projects that I can expla
 
 ### Featured work
 
-- [Job-Finder](https://github.com/tarunmotwani18/Job-Finder) — a Google Sheets tool that checks public company job feeds each morning, filters roles against my criteria and shows the new matches in one place.
-- [E-commerce orders analysis](https://github.com/tarunmotwani18/ecommerce-orders-sql) — SQL analysis of marketplace orders: revenue by month, top categories, repeat customers and late deliveries.
+- [Job-Finder](https://github.com/tarunmotwani18/Job-Finder) : a Google Sheets tool that checks public company job feeds each morning, filters roles against my criteria and shows the new matches in one place.
+- [E-commerce orders analysis](https://github.com/tarunmotwani18/ecommerce-orders-sql) : SQL analysis of marketplace orders: revenue by month, top categories, repeat customers and late deliveries.
 
 ### Currently working on
 
