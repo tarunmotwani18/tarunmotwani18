@@ -5,7 +5,7 @@ I'm an IBA master's student at Europa-Universität Viadrina in Frankfurt (Oder),
 ### Featured work
 
 - [AI growth engine](https://github.com/tarunmotwani18/lunch-proposal): finds and scores companies, writes outreach for approval, creates and checks ads, and catches leads with a live web page. Case study demo. [Open the page](https://tarunmotwani18.github.io/lunch-proposal/?lang=en)
-- [Job-Finder](https://github.com/tarunmotwani18/Job-Finder): checks more than 400 company job pages every morning, filters the jobs and explains why each one fits.
+- [Job-Finder](https://github.com/tarunmotwani18/Job-Finder): checks more than 800 company job pages every morning, filters the jobs and explains why each one fits.
 - [E-commerce orders analysis](https://github.com/tarunmotwani18/ecommerce-orders-sql): four business questions answered in SQL, from monthly revenue to repeat customers.
 
 ### How I work
